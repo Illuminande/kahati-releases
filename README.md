@@ -2,7 +2,7 @@
 
 **Split the bill, fair and square.** Scan the receipt, everyone picks what they had, and Kahati works out who owes what, service charge and PWD/senior discounts included. Then pay each other by GCash, Maya or bank in one tap.
 
-### [⬇️ Download Kahati for Android](https://github.com/Illuminande/kahati-releases/releases/latest/download/Kahati.apk)
+### [Download Kahati for Android](https://github.com/Illuminande/kahati-releases/releases/latest/download/Kahati.apk)
 
 Free. Android 8 and newer. iPhone isn't supported yet.
 
@@ -49,7 +49,7 @@ You only do this once. After that, Kahati tells you when there's a new version a
 
 **For a good scan:** lay the receipt flat, use bright light, and get close so the items and prices fill the photo.
 
-## For testers 🙏
+## For testers 
 
 Thank you for trying Kahati! It's new, so you may find bugs. Things that help most:
 
