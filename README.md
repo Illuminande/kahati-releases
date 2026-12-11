@@ -60,3 +60,5 @@ If the app crashes, it sends a report automatically (no names or numbers in it).
 ## Your data
 
 Kahati keeps your email, your name, the bills you're part of, and the payment options you add. Only your friends and the people on your bills can see your name and payment options. You can delete your account any time in **Account**, and that removes your details.
+
+[Privacy policy](PRIVACY.md) · [How to delete your account](DELETE-ACCOUNT.md)

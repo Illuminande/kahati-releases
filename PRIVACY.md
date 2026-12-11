@@ -1,0 +1,55 @@
+# Kahati Privacy Policy
+
+*Last updated: December 12, 2026*
+
+Kahati is a free app for splitting restaurant bills with friends. This page explains what information Kahati keeps, why, and who can see it. Questions? Email **kahati.app@gmail.com**.
+
+## What Kahati keeps
+
+| What | Why |
+|---|---|
+| **Your email address** | To sign you in with a one-time code, and so friends can add you. |
+| **Your name** | So friends know who's on a bill. |
+| **Your payment options** (GCash, Maya or bank numbers, account names, and QR codes you add) | So friends who owe you know how to pay you. Optional. |
+| **Your friends list and friend requests** | So you can split bills with them. |
+| **Bills you're part of**: title, date, items, prices, charges and discounts, who had what, who paid, and who has paid back | To work out who owes what. |
+| **Receipt photos** you scan into a bill | So everyone on the bill can check the receipt. |
+| **Notifications** (for example "Ben added you to a bill") and a **notification token** for your phone | To tell you when something happens. |
+| **Crash reports**: what went wrong, your phone model and Android version, and a random ID for your account | To find and fix crashes. They don't include your name, email, numbers or bill details. |
+
+**Receipts are read on your phone.** Kahati reads the receipt text on your phone, not on a server. Only the photo you keep with the bill is uploaded.
+
+Kahati doesn't use your location, contacts or microphone. The camera and photos are only used when you scan a receipt or a payment QR.
+
+## Who can see it
+
+- **Your friends and the people on your bills** can see your name and your payment options.
+- **People on a bill** can see that bill, its receipt photo, and who had what.
+- **Nobody else.** Kahati doesn't sell your information, doesn't show ads, and doesn't share your information with advertisers.
+
+Kahati uses these services to run:
+
+- **Supabase**: stores accounts, bills and receipt photos. Data is encrypted in transit.
+- **Google Firebase**: sends notifications (Firebase Cloud Messaging) and crash reports (Crashlytics).
+- **Gmail**: sends sign-in codes.
+- **GitHub**: hosts the app download for people who don't install from the Play Store.
+
+These services only process information to provide their part of Kahati.
+
+## Keeping and deleting your information
+
+Your information stays until you delete your account. You can delete it any time in the app: **Account → Delete my account**. See **[how to delete your account](DELETE-ACCOUNT.md)**, including how to ask by email if you can't open the app.
+
+When you delete your account, Kahati removes your email and sign-in, your payment options, your friends list, friend requests, notifications and notification tokens. Bills you shared with others stay, so their splits still add up, but your name on them changes to **"Deleted account"**.
+
+## Children
+
+Kahati isn't meant for children under 13, and doesn't knowingly collect their information.
+
+## Changes
+
+If this policy changes, the new version will be posted here with a new date.
+
+## Contact
+
+**kahati.app@gmail.com**
