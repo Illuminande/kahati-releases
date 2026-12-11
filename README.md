@@ -4,8 +4,6 @@
 
 ### [Download Kahati for Android](https://github.com/Illuminande/kahati-releases/releases/latest/download/Kahati.apk)
 
-Free. Android 8 and newer. iPhone isn't supported yet.
-
 <p>
   <img src="screenshots/1-bills.jpg" width="200" alt="Your bills and what you owe">
   <img src="screenshots/2-new-bill.jpg" width="200" alt="Making a new bill">
