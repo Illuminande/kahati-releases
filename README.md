@@ -5,10 +5,10 @@
 ### [Download Kahati for Android](https://github.com/Illuminande/kahati-releases/releases/latest/download/Kahati.apk)
 
 <p>
-  <img src="screenshots/1-bills.jpg" width="200" alt="Your bills and what you owe">
-  <img src="screenshots/2-new-bill.jpg" width="200" alt="Making a new bill">
-  <img src="screenshots/3-pick.jpg" width="200" alt="Picking what you had">
-  <img src="screenshots/4-pay.jpg" width="200" alt="Who owes what, and how to pay">
+  <img src="screenshots/1-scan.png" width="200" alt="Scan the receipt">
+  <img src="screenshots/2-pick.png" width="200" alt="Everyone picks what they had">
+  <img src="screenshots/3-split.png" width="200" alt="See who owes what">
+  <img src="screenshots/4-qr.png" width="200" alt="Pay back by QR">
 </p>
 
 ## What it does
@@ -35,7 +35,7 @@ You only do this once. After that, Kahati tells you when there's a new version a
 2. **Set your name** and, if you like, **how friends pay you**. The fastest way: tap **Add from your QR code** and pick a screenshot of your GCash, Maya or bank "receive money" QR.
 3. **Add friends** in the Friends tab using the email they signed in with. Once they add you back, you can split bills together.
 
-<img src="screenshots/5-payment-options.jpg" width="200" alt="Adding how friends pay you">
+<img src="screenshots/6-payment-options.png" width="200" alt="Adding how friends pay you"> <img src="screenshots/5-bills.png" width="200" alt="All your bills in one place">
 
 ## Splitting a bill
 
