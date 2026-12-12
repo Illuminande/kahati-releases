@@ -2,7 +2,19 @@
 
 **Split the bill, fair and square.** Scan the receipt, everyone picks what they had, and Kahati works out who owes what, service charge and PWD/senior discounts included. Then pay each other by GCash, Maya or bank in one tap.
 
-### [Download Kahati for Android](https://github.com/Illuminande/kahati-releases/releases/latest/download/Kahati.apk)
+## Help test Kahati (Android)
+
+Kahati needs testers before it can go public on the Play Store. It takes about 3 minutes.
+
+**You need:** an Android phone, and the Gmail you use for the Play Store.
+
+1. **[Ask to join the testers group](https://groups.google.com/g/kahati-testers)** with that Gmail, then message the person who invited you so they can approve you.
+2. Once approved, **[tap "Become a tester"](https://play.google.com/apps/testing/com.kahati.app)**.
+3. **Already have Kahati?** Uninstall it first. Your bills are saved to your account.
+4. **Install Kahati** using the Play Store link on that page, and sign in with the same email as before.
+5. **Stay a tester for at least 14 days.** Please don't uninstall or leave the test.
+
+Found something broken or confusing? Send a screenshot to kahati.app@gmail.com.
 
 <p>
   <img src="screenshots/1-scan.png" width="200" alt="Scan the receipt">
@@ -25,18 +37,9 @@
 - **Stay tidy.** Settled bills move to Archived, and you can delete bills you made.
 - **Notifications.** Know when you're added to a bill, when the split is final, and when someone pays you.
 
-## Install
-
-1. On your Android phone, tap **[Download Kahati](https://github.com/Illuminande/kahati-releases/releases/latest/download/Kahati.apk)**.
-2. Open the downloaded **Kahati.apk** (check your notifications or the Downloads folder).
-3. If Android asks, allow installing apps from your browser, then go back and tap **Install**.
-4. If Play Protect says the app is unknown, tap **More details**, then **Install anyway**. This shows for any app that isn't from the Play Store.
-
-You only do this once. After that, Kahati tells you when there's a new version and updates itself.
-
 ## Getting started
 
-1. **Sign in with your email.** Kahati sends you a 6-digit code. No password needed.
+1. **Sign in** with Google, or with your email. Kahati sends you a 6-digit code, so there is no password.
    *No email? Check your Spam folder and mark it "Not spam".*
 2. **Set your name** and, if you like, **how friends pay you**. The fastest way: tap **Add from your QR code** and pick a screenshot of your GCash, Maya or bank "receive money" QR.
 3. **Add friends** in the Friends tab using the email they signed in with, or their username. Once they add you back, you can split bills together.
@@ -53,18 +56,20 @@ You only do this once. After that, Kahati tells you when there's a new version a
 
 **For a good scan:** lay the receipt flat, use bright light, and get close so the items and prices fill the photo.
 
-## For testers 
-
-Thank you for trying Kahati! It's new, so you may find bugs. Things that help most:
+## What helps most while testing
 
 - Scanning real receipts from different restaurants. Tell us which ones came out wrong.
 - Splitting a real bill with friends, from start to paid.
 - Anything confusing, slow, or that made you stop and think.
 
-If the app crashes, it sends a report automatically (no names or numbers in it). For everything else, message whoever shared Kahati with you, or [open an issue](https://github.com/Illuminande/kahati-releases/issues) if you have a GitHub account. Screenshots help a lot.
+If the app crashes, it sends a report automatically (no names or numbers in it).
 
 ## Your data
 
 Kahati keeps your email, your name, the bills you're part of and your comments on them, and the payment options you add. Only your friends and the people on your bills can see your name and payment options. You can delete your account any time in **Account**, and that removes your details.
 
 [Privacy policy](PRIVACY.md) · [How to delete your account](DELETE-ACCOUNT.md)
+
+---
+
+Can't use the Play Store? There is also a [direct APK download](https://github.com/Illuminande/kahati-releases/releases/latest/download/Kahati.apk). It doesn't count as testing.
