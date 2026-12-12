@@ -10,6 +10,8 @@ Kahati is a free app for splitting restaurant bills with friends. This page expl
 |---|---|
 | **Your email address** | To sign you in with a one-time code, and so friends can add you. |
 | **Your name** | So friends know who's on a bill. |
+| **Your username**, if you choose one | So friends can add you without your email. Optional. |
+| **Names you type in** for people who aren't on Kahati | To split a bill with them. Only the name is kept. |
 | **Your profile photo**, if you add one | So friends recognize you. Optional. |
 | **Your payment options** (GCash, Maya or bank numbers, account names, and QR codes you add) | So friends who owe you know how to pay you. Optional. |
 | **Your friends list and friend requests** | So you can split bills with them. |
@@ -26,7 +28,9 @@ Kahati doesn't use your location, contacts or microphone. The camera and photos 
 ## Who can see it
 
 - **Your friends and the people on your bills** can see your name, profile photo and payment options.
-- **People on a bill** can see that bill, its receipt photo, and who had what.
+- **People on a bill** can see that bill, its receipt photo, and who had what. That includes any names typed in for people who aren't on Kahati.
+- **Anyone who knows your username** can send you a friend request. You can't be found by searching.
+- **Summary pictures** are only sent when you share one, to whoever you choose. They show names, what each person had, and the payer's payment options.
 - **A payment screenshot** can only be seen by you and the person you paid.
 - **Nobody else.** Kahati doesn't sell your information, doesn't show ads, and doesn't share your information with advertisers.
 
@@ -43,7 +47,7 @@ These services only process information to provide their part of Kahati.
 
 Your information stays until you delete your account. You can delete it any time in the app: **Account → Delete my account**. See **[how to delete your account](DELETE-ACCOUNT.md)**, including how to ask by email if you can't open the app.
 
-When you delete your account, Kahati removes your email and sign-in, your profile photo, your payment options, your friends list, friend requests, notifications and notification tokens. Bills you shared with others stay, so their splits still add up, but your name on them changes to **"Deleted account"**.
+When you delete your account, Kahati removes your email and sign-in, your username, your profile photo, your payment options, your friends list, the names you typed in, friend requests, notifications and notification tokens. Bills you shared with others stay, so their splits still add up, but your name on them changes to **"Deleted account"**.
 
 ## Children
 
