@@ -1,6 +1,6 @@
 # Kahati Privacy Policy
 
-*Last updated: December 12, 2026*
+*Last updated: December 13, 2026*
 
 Kahati is a free app for splitting restaurant bills with friends. This page explains what information Kahati keeps, why, and who can see it. Questions? Email **kahati.app@gmail.com**.
 
@@ -13,6 +13,7 @@ Kahati is a free app for splitting restaurant bills with friends. This page expl
 | **Your username**, if you choose one | So friends can add you without your email. Optional. |
 | **Names you type in** for people who aren't on Kahati | To split a bill with them. Only the name is kept. |
 | **Your profile photo**, if you add one | So friends recognize you. Optional. |
+| **Your currency choice**, if you pick one | To show that sign next to amounts. Nothing is converted. Optional. |
 | **Your payment options** (GCash, Maya or bank numbers, account names, and QR codes you add) | So friends who owe you know how to pay you. Optional. |
 | **Your friends list and friend requests** | So you can split bills with them. |
 | **Who you blocked**, and **reports you send** (what you picked, what you wrote, and the person or bill) | To keep people you blocked away from you, and to check reports. |
