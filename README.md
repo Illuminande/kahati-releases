@@ -8,8 +8,8 @@ Kahati needs testers before it can go public on the Play Store. It takes about 3
 
 **You need:** an Android phone, and the Gmail you use for the Play Store.
 
-1. **[Ask to join the testers group](https://groups.google.com/g/kahati-testers)** with that Gmail, then message the person who invited you so they can approve you.
-2. Once approved, **[tap "Become a tester"](https://play.google.com/apps/testing/com.kahati.app)**.
+1. **[Ask to join the testers group](https://groups.google.com/g/kahati-testers)** with your Play Store email, then message the person who invited you so they can approve you.
+2. Once approved, tap **["Become a tester"](https://play.google.com/apps/testing/com.kahati.app)**.
 3. **Already have Kahati?** Uninstall it first. Your bills are saved to your account.
 4. **Install Kahati** using the Play Store link on that page, and sign in with the same email as before.
 5. **Stay a tester for at least 14 days.** Please don't uninstall or leave the test.
