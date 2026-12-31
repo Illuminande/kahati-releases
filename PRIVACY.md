@@ -1,6 +1,6 @@
 # Kahati Privacy Policy
 
-*Last updated: December 16, 2026*
+*Last updated: January 1, 2027*
 
 Kahati is a free app for splitting restaurant bills with friends. This page explains what information Kahati keeps, why, and who can see it. Questions? Email **kahati.app@gmail.com**.
 
@@ -19,8 +19,9 @@ Kahati is a free app for splitting restaurant bills with friends. This page expl
 | **Who you blocked**, and **reports you send** (what you picked, what you wrote, and the person or bill) | To keep people you blocked away from you, and to check reports. |
 | **When you agreed to the terms of use** | To know you accepted them. |
 | **Bills you're part of**: title, date, items, prices, charges and discounts, who had what, who paid, and who has paid back | To work out who owes what. |
+| **Group bills you're in**: title, who's in it, each expense (what for, amount, icon, items and who had what), who paid and who it's for, and payments marked | To work out who pays whom. |
 | **Comments** you leave on a bill | So people on the bill can talk about it. You can delete your own. |
-| **Receipt photos** you scan into a bill | So everyone on the bill can check the receipt. |
+| **Receipt photos** you scan into a bill or a group bill | So everyone on the bill or in the group can check the receipt. |
 | **A receipt you send in**: its photo, the text Kahati read from it, and your account ID | Only if a scan didn't add up and you tap **Send receipt**. To fix scanning. Optional. |
 | **Payment screenshots**, if you add one when you mark a bill as paid | So the person you paid can check the payment. Optional. |
 | **Notifications** (for example "Ben added you to a bill") and a **notification token** for your phone | To tell you when something happens. |
@@ -32,8 +33,9 @@ Kahati doesn't use your location, contacts or microphone. The camera and photos 
 
 ## Who can see it
 
-- **Your friends and the people on your bills** can see your name, profile photo and payment options.
+- **Your friends, the people on your bills and the people in your group bills** can see your name, profile photo and payment options.
 - **People on a bill** can see that bill, its receipt photo, and who had what and the comments on it. A bill includes any names typed in for people who aren't on Kahati. Whoever made a bill can delete it, which removes it, its comments and its photos for everyone.
+- **People in a group bill** can see its expenses, their receipt photos, who had what and the payments marked. Whoever added an expense, or made the group bill, can change or delete it. Whoever made the group bill can delete it, which removes it and its photos for everyone.
 - **Anyone who knows your username** can send you a friend request. You can't be found by searching.
 - **Summary pictures** are only sent when you share one, to whoever you choose. They show names, what each person had, and the payer's payment options.
 - **A payment screenshot** can only be seen by you and the person you paid.
@@ -54,7 +56,7 @@ These services only process information to provide their part of Kahati.
 
 Your information stays until you delete your account. You can delete it any time in the app: **Account → Delete my account**. See **[how to delete your account](DELETE-ACCOUNT.md)**, including how to ask by email if you can't open the app.
 
-When you delete your account, Kahati removes your email and sign-in, your username, your profile photo, your payment options, your friends list, the names you typed in, friend requests, your comments, the receipts you sent in, notifications and notification tokens. Reports are kept, so problems can still be checked. Bills you shared with others stay, so their splits still add up, but your name on them changes to **"Deleted account"**.
+When you delete your account, Kahati removes your email and sign-in, your username, your profile photo, your payment options, your friends list, the names you typed in, friend requests, your comments, the receipts you sent in, notifications and notification tokens. Reports are kept, so problems can still be checked. Bills and group bills you shared with others stay, so their splits still add up, but your name on them changes to **"Deleted account"**.
 
 ## Children
 

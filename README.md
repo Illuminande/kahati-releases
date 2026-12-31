@@ -33,6 +33,7 @@ Found something broken or confusing? Send a screenshot to kahati.app@gmail.com.
 - **Pay back in one tap.** Copy your friend's GCash, Maya or bank number, or scan their QR. Mark it paid when you're done.
 - **Or assign it yourself.** Whoever made the bill can say who had what. Friends without the app can be added by name. They can't be marked as the one who paid.
 - **Share the split.** Send one picture with what everyone owes and how to pay.
+- **Group bills for trips.** Put a whole trip or outing in one place. Anyone in the group adds what they paid for, and Kahati works out who pays whom in as few payments as possible.
 - **Comments.** Leave a message on a bill.
 - **Stay tidy.** Settled bills move to Archived, and you can delete bills you made.
 - **Notifications.** Know when you're added to a bill, when the split is final, and when someone pays you.
@@ -56,6 +57,13 @@ New to Kahati? Try a made-up bill first: **Settings**, then **Try a practice bil
 4. Once everyone has submitted, the split is final. Each person sees what they owe and how to pay.
 5. After paying, tap **I've paid** so everyone knows.
 
+## A trip or an outing (group bill)
+
+1. Tap **New bill**, then **Group bill**. Name it and add who's coming.
+2. Anyone in the group taps **Add expense** whenever someone pays for something. Type one amount and pick who it's for, or tap **Scan receipt** and tap who had each item.
+3. **Who pays whom** is kept up to date. Tap **Mark paid** as people settle up.
+4. Share the summary picture, and close the group bill once everyone is at zero.
+
 **For a good scan:** lay the receipt flat, use bright light, and get close so the items and prices fill the photo.
 
 ## What helps most while testing
@@ -69,7 +77,7 @@ If the app crashes, it sends a report automatically (no names or numbers in it).
 
 ## Your data
 
-Kahati keeps your email, your name, the bills you're part of with their receipt photos, payment screenshots and comments, and the payment options you add. Only your friends and the people on your bills can see your name and payment options. You can delete your account any time in **Account**, and that removes your details.
+Kahati keeps your email, your name, the bills and group bills you're part of with their receipt photos, payment screenshots and comments, and the payment options you add. Only your friends and the people on your bills or in your groups can see your name and payment options. You can delete your account any time in **Account**, and that removes your details.
 
 [Privacy policy](PRIVACY.md) · [How to delete your account](DELETE-ACCOUNT.md)
 
