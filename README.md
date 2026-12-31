@@ -12,7 +12,7 @@ Kahati needs testers before it can go public on the Play Store. It takes about 3
 2. Once approved, tap **["Become a tester"](https://play.google.com/apps/testing/com.kahati.app)**.
 3. **Already have Kahati?** Uninstall it first. Your bills are saved to your account.
 4. **Install Kahati** using the Play Store link on that page, and sign in with the same email as before.
-5. **Stay a tester for at least 14 days.** Please don't uninstall or leave the test.
+5. **Stay a tester until Kahati is public**, which is at least 14 days. Please don't uninstall or leave the test.
 
 Found something broken or confusing? Send a screenshot to kahati.app@gmail.com.
 
@@ -27,11 +27,11 @@ Found something broken or confusing? Send a screenshot to kahati.app@gmail.com.
 
 ## What it does
 
-- **Scan the receipt.** Take a photo or pick one from your gallery. Kahati reads the items and prices, even faded restaurant receipts, and works offline.
+- **Scan the receipt.** Take a photo or pick one from your gallery. Kahati reads the items and prices, even faded restaurant receipts, and works offline. Missed a name or price? Copy it from a picture of that line.
 - **Everyone picks what they had.** Each person ticks their own items on their phone. Shared something? Say you had 1 of the 3 iced teas.
 - **Fair split, worked out for you.** Service charge and PWD/senior discounts go to the right people.
 - **Pay back in one tap.** Copy your friend's GCash, Maya or bank number, or scan their QR. Mark it paid when you're done.
-- **Or assign it yourself.** Whoever made the bill can say who had what. Friends without the app can be added by name.
+- **Or assign it yourself.** Whoever made the bill can say who had what. Friends without the app can be added by name. They can't be marked as the one who paid.
 - **Share the split.** Send one picture with what everyone owes and how to pay.
 - **Comments.** Leave a message on a bill.
 - **Stay tidy.** Settled bills move to Archived, and you can delete bills you made.
@@ -48,8 +48,10 @@ Found something broken or confusing? Send a screenshot to kahati.app@gmail.com.
 
 ## Splitting a bill
 
-1. Whoever paid taps **New bill**, then **Scan receipt** (or types the items in).
-2. Check the items, add who's splitting and who paid, then save.
+New to Kahati? Try a made-up bill first: **Settings**, then **Try a practice bill**.
+
+1. Anyone at the table taps **New bill**, then **Scan receipt** (or types the items in).
+2. Check the items, add who's splitting, pick who paid, then tap **Create bill**. Someone else paid? Add them as a friend first, so others can pay them back.
 3. Everyone opens the bill, ticks what they had, and taps **Submit my picks**.
 4. Once everyone has submitted, the split is final. Each person sees what they owe and how to pay.
 5. After paying, tap **I've paid** so everyone knows.
@@ -58,7 +60,8 @@ Found something broken or confusing? Send a screenshot to kahati.app@gmail.com.
 
 ## What helps most while testing
 
-- Scanning real receipts from different restaurants. Tell us which ones came out wrong.
+- Using it on real meals, at least once a week.
+- Scanning real receipts from different restaurants. If one comes out wrong, tap **Send receipt** when the app offers it.
 - Splitting a real bill with friends, from start to paid.
 - Anything confusing, slow, or that made you stop and think.
 
@@ -66,7 +69,7 @@ If the app crashes, it sends a report automatically (no names or numbers in it).
 
 ## Your data
 
-Kahati keeps your email, your name, the bills you're part of and your comments on them, and the payment options you add. Only your friends and the people on your bills can see your name and payment options. You can delete your account any time in **Account**, and that removes your details.
+Kahati keeps your email, your name, the bills you're part of with their receipt photos, payment screenshots and comments, and the payment options you add. Only your friends and the people on your bills can see your name and payment options. You can delete your account any time in **Account**, and that removes your details.
 
 [Privacy policy](PRIVACY.md) · [How to delete your account](DELETE-ACCOUNT.md)
 
